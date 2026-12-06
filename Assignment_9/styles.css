@@ -1,0 +1,97 @@
+:root {
+  color-scheme: light;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #1f2937;
+  background: #f3f5fa;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+header,
+main,
+footer {
+  width: min(820px, calc(100% - 32px));
+  margin-inline: auto;
+  padding: 18px;
+}
+
+header {
+  background: #e4ebfa;
+}
+
+main {
+  min-height: 60vh;
+}
+
+button,
+input,
+select {
+  margin: 4px;
+  padding: 8px;
+  border: 1px solid #9ca3af;
+  border-radius: 4px;
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+article,
+.widget,
+.team {
+  margin: 10px 0;
+  padding: 14px;
+  background: #ffffff;
+  border-radius: 6px;
+}
+
+.highlight {
+  background: #fff0aa !important;
+}
+
+.selected {
+  color: #dc2626;
+}
+
+.department-color {
+  background: #cce9ff;
+}
+
+.employee-row {
+  padding: 6px;
+}
+
+.banner {
+  background: #dce9ff;
+}
+
+.error {
+  color: #b91c1c;
+}
+
+#modal[hidden] {
+  display: none;
+}
+
+#modal:not([hidden]) {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background: rgba(0, 0, 0, 0.53);
+}
+
+.modal-card {
+  padding: 25px;
+  background: #ffffff;
+  border-radius: 8px;
+}

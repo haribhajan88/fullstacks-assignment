@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Q9 - Multi-jQuery Widgets</title>
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <header><h1>Q9 - Multi-jQuery Widgets</h1></header>
+  <main>
+    <p>Both jQuery versions operate independently on this page.</p>
+    <section class="widget">
+      <h2>Carousel</h2>
+      <div id="slides">
+        <p>Slide 1: Java</p>
+        <p>Slide 2: Web Development</p>
+        <p>Slide 3: Cybersecurity</p>
+        <p>Slide 4: Machine Learning</p>
+        <p>Slide 5: Networking</p>
+      </div>
+      <button id="next" type="button">Next slide</button>
+    </section>
+    <section class="widget">
+      <h2>Notifications</h2>
+      <button id="open" type="button" data-tip="Open a notification">Open notification</button>
+      <span id="tip" hidden></span>
+    </section>
+    <div id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+      <div class="modal-card">
+        <h2 id="modalTitle">Notification</h2>
+        <p>You have a new update!</p>
+        <button id="close" type="button">Close</button>
+      </div>
+    </div>
+  </main>
+  <footer>Assignment 9 | jQuery practice</footer>
+  <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+  <script>var jq1 = jQuery;</script>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
